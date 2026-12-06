@@ -6,6 +6,7 @@ Cotton speed,60,0.67
 Cotton speed,60,0.85
 Cotton speed,60,1.13
 Cotton speed,60,0.71
+Cotton speed,60,0.89
 
 Cotton speed,40,0.51
 Cotton speed,40,0.46
@@ -35,6 +36,12 @@ Cotton speed,40,0.33
 Cotton speed,40,0.46
 Cotton speed,40,0.47
 Cotton speed,40,0.46
+Cotton speed,40,0.57
+Cotton speed,40,0.52
+Cotton speed,40,0.38
+Cotton speed,40,0.47
+Cotton speed,40,0.47
+Cotton speed,40,0.51
 
 Cotton eco,40,0.63
 Cotton eco,40,0.63
@@ -43,6 +50,7 @@ Cotton eco,40,0.25
 Cotton eco,40,0.36
 Cotton eco,40,0.20
 Cotton eco,40,0.57
+Cotton eco,40,0.68
 
 Cotton eco,30,0.20
 
@@ -68,6 +76,14 @@ Mix eco,40,0.36
 Mix eco,40,0.33
 Mix eco,40,0.29
 Mix eco,40,0.28
+Mix eco,40,0.32
+Mix eco,40,0.25
+Mix eco,40,0.31
+Mix eco,40,0.28
+Mix eco,40,0.28
+Mix eco,40,0.33
+Mix eco,40,0.26
+Mix eco,40,0.30
 
 Mix eco,30,0.17
 
@@ -115,6 +131,9 @@ Mix speed,40,0.40
 Mix speed,40,0.41
 Mix speed,40,0.47
 Mix speed,40,0.33
+Mix speed,40,0.32
+Mix speed,40,0.34
+Mix speed,40,0.29
 
 Mix speed,30,0.16
 Mix speed,30,0.22
@@ -128,6 +147,7 @@ Super quick 30,,0.04
 Super quick 30,,0.04
 Super quick 30,,0.04
 Super quick 30,,0.03
+Super quick 30,,0.04
 Super quick 30,,0.04
 Super quick 30,,0.04
 Super quick 30,,0.02
