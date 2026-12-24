@@ -19,7 +19,7 @@ These are not randomised tests.  Most pertinently:, I tend to choose "cotton" fo
 - Within one cycle type and temperature, there is substantial variation.  Anecdotally, I suspect the variation depends on type and amount of clothes to be washed.  In practice, it's difficult to check this because I don't wear exactly the same clothes all the time!
 - Mix speed at 40degC has a statistically higher energy usage than Mix eco at 40degC.
   - Mix speed: mean = 0.392 kWh, SD = 0.083, n = 50
-  - Mix eco:   mean = 0.311 kWh, SD = 0.065, n = 37
-  - Difference in means (speed - eco) = 0.081 kWh
-  - 95% CI for difference = [0.050, 0.113] kWh
-  - Welch t-test: t = 5.109, df = 84.8, p = 1.967e-06
+  - Mix eco:   mean = 0.302 kWh, SD = 0.064, n = 49
+  - Difference in means (speed - eco) = 0.090 kWh
+  - 95% CI for difference = [0.060, 0.120] kWh
+  - Welch t-test: t = 6.035, df = 91.8, p = 3.319e-08
